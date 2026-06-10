@@ -1,5 +1,4 @@
 # JustKobi
-# JustKobi
 
 JustKobi is a gaming and education YouTube website built to share videos, tutorials, and updates in one clean place.
 
